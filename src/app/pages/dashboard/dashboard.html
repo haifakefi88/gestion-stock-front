@@ -1,0 +1,31 @@
+
+
+<div class="application">
+  <aside class="sidebar">
+    <h2> 📦 StockPro</h2>
+
+    <p class="menu-titre">Menu Principal</p>
+
+    <button
+      (click)="changerPage('dashboard')"
+      [class.active]="menuActif === 'dashboard'">
+      🏠 Tableau de bord
+    </button>
+
+
+    <a routerLink="/dashboard/produits" style="text-decoration :none">📦 Produits</a>
+
+    <button
+      (click)="changerPage('mouvements')"
+      [class.active]="menuActif === 'mouvements'">
+      🔄 Entrées / Sorties
+    </button>
+
+  </aside>
+
+  <main class="contenu">
+   <router-outlet></router-outlet>
+
+  </main>
+</div>
+

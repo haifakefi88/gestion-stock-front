@@ -1,0 +1,187 @@
+
+:host {
+  display: block;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.page-stock {
+  display: grid;
+  gap: 24px;
+}
+
+.entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+h1, h2 {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 19px;
+}
+
+p {
+  color: #64748b;
+}
+
+.indicateurs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.carte, .panneau {
+  background: white;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 3px 12px #0f172a0a;
+}
+
+.carte span {
+  display: block;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.carte strong {
+  display: block;
+  font-size: 30px;
+  margin-top: 12px;
+}
+
+.rouge {
+  color: #dc2626;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 18px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  align-self: end;
+}
+
+input, select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  font: inherit;
+}
+
+button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.enregistrer {
+  grid-column: 1 / -1;
+  color: white;
+  background: #4f46e5;
+}
+
+.enregistrer:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.actualiser {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.message {
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.succes {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.erreur {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+th, td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.entree {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.sortie {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.badge-alerte {
+  display: inline-block;
+  padding: 5px 10px;
+  color: #b91c1c;
+  background: #fee2e2;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.vide {
+  padding: 12px 0;
+}
+
+@media (max-width: 700px) {
+  .indicateurs {
+    grid-template-columns: 1fr;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .entete {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .enregistrer {
+    grid-column: auto;
+  }
+}

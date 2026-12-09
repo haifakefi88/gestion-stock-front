@@ -1,0 +1,66 @@
+<div class="container">
+  <h2 class="page-title">
+    Liste des produits
+    <span class="count">{{ productlist().length }}</span>
+  </h2>
+
+  <div class="products-grid" *ngIf="productlist().length > 0; else aucunProduit">
+    <div class="product-card" *ngFor="let produit of productlist()">
+
+      <div class="card-header">
+        <div class="card-heading">
+          <span class="card-id">#{{ produit.id }}</span>
+          <h3 class="card-title">{{ produit.titre }}</h3>
+        </div>
+        <span class="badge" [ngClass]="getStatusClass(produit.status)">
+          {{ produit.status }}
+        </span>
+      </div>
+
+      <div class="card-body">
+        <span class="code-chip">{{ produit.code }}</span>
+        <p class="card-description">{{ produit.description }}</p>
+      </div>
+
+      <!-- Quantité -->
+      <div class="card-total">
+        <span class="label">Quantité</span>
+        <span class="total-value">{{ produit.quantite ?? 0 }}</span>
+      </div>
+
+      <div class="card-footer">
+        <div class="date-item">
+          <span class="label">Début</span>
+          <span class="value">{{ produit.dateDebut | date:'dd/MM/yyyy' }}</span>
+        </div>
+        <span class="date-arrow">→</span>
+        <div class="date-item">
+          <span class="label">Fin</span>
+          <span class="value">{{ produit.dateFin | date:'dd/MM/yyyy' }}</span>
+        </div>
+      </div>
+
+      <!-- Boutons d'action -->
+      <div class="card-actions">
+        <button type="button" class="btn btn-buy" (click)="acheter(produit)">
+          + Acheter
+        </button>
+        <button type="button" class="btn btn-sell"
+                (click)="vendre(produit)"
+                [disabled]="(produit.quantite ?? 0) <= 0">
+          − Vendre
+        </button>
+        <button type="button" class="btn btn-delete" (click)="supprimer(produit)">
+          Supprimer
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <ng-template #aucunProduit>
+    <div class="empty-state">
+      <p>Aucun produit disponible.</p>
+    </div>
+  </ng-template>
+</div>

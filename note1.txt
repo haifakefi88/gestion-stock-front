@@ -1,0 +1,25 @@
+
+
+lien chatgpt login avec email 
+
+
+
+
+"node_modules/bootstrap/dist/css/bootstrap.min.css",
+
+
+
+
+code .  : permet d’ouvrir Visual Studio Code dans 
+le dossier actuel de ton projet Angular gestion-stock.
+
+
+
+
+CREATE DATABASE IF NOT EXISTS gestion_stock
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE gestion_stock;
+
+SELECT DATABASE();
