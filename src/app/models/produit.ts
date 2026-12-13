@@ -4,6 +4,7 @@ export class Produit {
   titre?: string;
   code?: string;
   description?: string;
+  quantite?:string
   dateDebut?: Date;
   dateFin?: Date;
   status?: string;

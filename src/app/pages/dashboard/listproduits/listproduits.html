@@ -22,12 +22,12 @@
         <p class="card-description">{{ produit.description }}</p>
       </div>
 
-      <!-- Quantité -->
+      <!-- Quantité
       <div class="card-total">
         <span class="label">Quantité</span>
         <span class="total-value">{{ produit.quantite ?? 0 }}</span>
       </div>
-
+      -->
       <div class="card-footer">
         <div class="date-item">
           <span class="label">Début</span>
@@ -40,16 +40,16 @@
         </div>
       </div>
 
-      <!-- Boutons d'action -->
+      <!-- Boutons d'action
       <div class="card-actions">
         <button type="button" class="btn btn-buy" (click)="acheter(produit)">
           + Acheter
-        </button>
-        <button type="button" class="btn btn-sell"
+        </button>-->
+       <!-- <button type="button" class="btn btn-sell"
                 (click)="vendre(produit)"
                 [disabled]="(produit.quantite ?? 0) <= 0">
           − Vendre
-        </button>
+        </button>-->
         <button type="button" class="btn btn-delete" (click)="supprimer(produit)">
           Supprimer
         </button>
@@ -63,4 +63,4 @@
       <p>Aucun produit disponible.</p>
     </div>
   </ng-template>
-</div>
+

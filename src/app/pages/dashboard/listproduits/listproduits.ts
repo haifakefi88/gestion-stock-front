@@ -28,7 +28,7 @@ export class Listproduits implements OnInit {
   }
 
   // Acheter : quantité + 1
-  acheter(produit: Produit): void {
+ /* acheter(produit: Produit): void {
     this.changerQuantite(produit, (produit.quantite ?? 0) + 1);
   }
 
@@ -51,7 +51,7 @@ export class Listproduits implements OnInit {
       error: (err) => console.error('Erreur de mise à jour :', err)
     });
   }
-
+*/
   // Supprimer le produit
   supprimer(produit: Produit): void {
     if (!confirm(`Supprimer le produit « ${produit.titre} » ?`)) return;

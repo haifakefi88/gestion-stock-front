@@ -22,11 +22,11 @@ export class StockService {
 }
 
  updateProduit(produit: Produit): Observable<Produit> {
-  return this.http.put<Produit>(`${this.apiUrl}/produits/${produit.id}`, produit);
+  return this.http.put<Produit>(`${this.api}/produits/${produit.id}`, produit);
 }
 
 deleteProduit(id: number): Observable<void> {
-  return this.http.delete<void>(`${this.apiUrl}/produits/${id}`);
+  return this.http.delete<void>(`${this.api}/produits/${id}`);
 }
 
 }
